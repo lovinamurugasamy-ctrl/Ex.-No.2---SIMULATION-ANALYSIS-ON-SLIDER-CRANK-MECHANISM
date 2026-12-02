@@ -17,7 +17,7 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-.Open the virtual Lab website and select the Velocity and Acceleration analysis of Slider crank mechanism.
+1.Open the virtual Lab website and select the Velocity and Acceleration analysis of Slider crank mechanism.
 
 2.Click on the variables option and enter the required link lengths and input angles.
 
